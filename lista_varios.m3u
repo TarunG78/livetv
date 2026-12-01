@@ -1,8 +1,5 @@
-#EXTM3U billed-msg="2026-11-30 18:10:18"
+#EXTM3U billed-msg="2026-12-01 06:48:58"
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-id="4TVNews.in@SD" group-title="ALL INDIA FREE",4TV News (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/647/master.m3u8
 #EXTINF:-1 tvg-id="6TVTelugu.in@SD" group-title="ALL INDIA FREE",6 TV Telugu (576p)
 https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 #EXTINF:-1 tvg-id="6TVTelugu.in@SD" group-title="ALL INDIA FREE",6 TV Telugu (576p)
@@ -115,8 +112,6 @@ https://stream.ottlive.co.in/aryatvtamil/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
 #EXTINF:-1 tvg-id="Aastha.in@HD" group-title="ALL INDIA FREE",Aastha (720p)
 https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
-#EXTINF:-1 tvg-id="Aastha.in@SD" group-title="ALL INDIA FREE",Aastha (576p)
-http://163.61.226.31:9981/stream/channelid/565086134?profile=pass
 #EXTINF:-1 tvg-id="Aastha.in@SD" group-title="ALL INDIA FREE",Aastha (576p)
 https://cdn.pishow.tv/ott/live/1454/master.m3u8
 #EXTINF:-1 tvg-id="Aastha.in@SD" group-title="ALL INDIA FREE",Aastha (576p)
@@ -263,8 +258,6 @@ https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 #EXTINF:-1 tvg-id="AlrightTV.in@SD" group-title="ALL INDIA FREE",Alright! TV (1080p)
 https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
-#EXTINF:-1 tvg-id="AMNTV.in@SD" group-title="ALL INDIA FREE",AMN TV (576p)
-https://live.onecloudlive.in/amn/amntv/index.m3u8
 #EXTINF:-1 tvg-id="AmritGurbani.in@SD" group-title="ALL INDIA FREE",Amrit Gurbani (720p)
 https://samitaorigin.tangotv.in/AMRITGURBANI/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AmritGurbani.in@SD" group-title="ALL INDIA FREE",Amrit Gurbani (360p)
@@ -289,8 +282,6 @@ https://indianews-yupp.vgcdn.net/anandtv/index.m3u8
 https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
 #EXTINF:-1 tvg-id="AnandaBarta.in@SD" group-title="ALL INDIA FREE",Ananda Barta (720p)
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-#EXTINF:-1 tvg-id="AnandpurLive.in@HD" group-title="ALL INDIA FREE",Anandpur Live (720p)
-https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8
 #EXTINF:-1 tvg-id="ANBNews.in@SD" group-title="ALL INDIA FREE",ANB News (1080p)
 https://stream.ottlive.co.in/anb/index.m3u8
 #EXTINF:-1 tvg-id="ANBNews.in@SD" group-title="ALL INDIA FREE",ANB News (720p)
@@ -373,8 +364,6 @@ https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.in@SD" group-title="ALL INDIA FREE",Apna Punjab TV (576p)
 https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AradanaTV.in@SD" group-title="ALL INDIA FREE",Aradana TV (576p)
-https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8
-#EXTINF:-1 tvg-id="AradanaTV.in@SD" group-title="ALL INDIA FREE",Aradana TV (576p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ArgusNews.in@SD" group-title="ALL INDIA FREE",Argus News (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8
@@ -384,8 +373,6 @@ https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
 https://stream.ottlive.co.in/argus/index.m3u8
 #EXTINF:-1 tvg-id="ArputharYesuTV.in@SD" group-title="ALL INDIA FREE",Arputhar Yesu TV (576p)
 https://account33.livebox.co.in/jesushelpshls/live.m3u8
-#EXTINF:-1 tvg-id="AshwaveegaNews24x7.in@SD" group-title="ALL INDIA FREE",Ashwaveega News 24x7 (720p)
-https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8
 #EXTINF:-1 tvg-id="AsianNews.in@SD" group-title="ALL INDIA FREE",Asian News (1080p)
 https://stream.ottlive.co.in/asiannews/index.m3u8
 #EXTINF:-1 tvg-id="AsianNews.in@SD" group-title="ALL INDIA FREE",Asian News (576p)
@@ -441,8 +428,6 @@ https://fta.ektv.in/live/675/master.m3u8
 https://mumt05.tangotv.in/87NeALx2ASSAMTALKS/index.m3u8
 #EXTINF:-1 tvg-id="Astroscience.in@SD" group-title="ALL INDIA FREE",Astroscience (576p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="ATNSamachar.in@SD" group-title="ALL INDIA FREE",ATN Samachar (1080p)
-https://newsliveindia.com:4433/atn/index.m3u8
 #EXTINF:-1 tvg-id="AwaazIndiaTV.in@SD" group-title="ALL INDIA FREE",Awaaz India TV (720p) [Not 24/7]
 https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 #EXTINF:-1 tvg-id="AwakeningTV.in@SD" group-title="ALL INDIA FREE",Awakening TV (576p)
@@ -555,8 +540,6 @@ https://mumt07.tangotv.in/zHjX9OFlBANSALNEWS/index.m3u8
 https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
 #EXTINF:-1 tvg-id="BhagyamTV.in@SD" group-title="ALL INDIA FREE",Bhagyam TV (576p) [Not 24/7]
 https://bhagyam.iptv.pics/bhagyam/index.m3u8
-#EXTINF:-1 tvg-id="BhakthiSiri.in@SD" group-title="ALL INDIA FREE",Bhakthi Siri (576p)
-https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in@SD" group-title="ALL INDIA FREE",Bhakthi TV (576p)
 https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in@SD" group-title="ALL INDIA FREE",Bhakthi TV (576p)
@@ -643,8 +626,6 @@ https://jmp2.uk/stvp-IN4000600Q
 https://lamhas.net/bollywoodmasala/index.m3u8
 #EXTINF:-1 tvg-id="BoogleBollywood.in@SD" group-title="ALL INDIA FREE",Boogle Bollywood (720p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="BRKNews.in@SD" group-title="ALL INDIA FREE",BRK News (720p)
-https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8
 #EXTINF:-1 tvg-id="BRKNews.in@SD" group-title="ALL INDIA FREE",BRK News (576p)
 https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8
 #EXTINF:-1 tvg-id="BRKNews.in@SD" group-title="ALL INDIA FREE",BRK News (576p)
@@ -669,8 +650,6 @@ https://cdn.pishow.tv/ott/live/963/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/211125/calvarytv/playlist.m3u8
 #EXTINF:-1 tvg-id="CCNET.in@SD" group-title="ALL INDIA FREE",CC NET (1080p)
 https://live.skystream.in/live/ccnet7082/index.m3u8
-#EXTINF:-1 tvg-id="CCTVKunnamkulam.in@SD" group-title="ALL INDIA FREE",CCTV Kunnamkulam (720p)
-https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CCV.in@SD" group-title="ALL INDIA FREE",CCV (480p)
 https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelDivya.in@SD" group-title="ALL INDIA FREE",Channel Divya (1080p)
@@ -740,14 +719,8 @@ https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="Colors.in@SD" group-title="ALL INDIA FREE",Colors (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
-#EXTINF:-1 tvg-id="ColorsBangla.in@SD" group-title="ALL INDIA FREE",Colors Bangla (1080p)
-http://103.16.24.4:8083/12.m3u8
 #EXTINF:-1 tvg-id="ColorsCineplex.in@SD" group-title="ALL INDIA FREE",Colors Cineplex (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-#EXTINF:-1 tvg-id="ColorsCineplexBollywood.in@SD" group-title="ALL INDIA FREE",Colors Cineplex Bollywood (576p)
-http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
-#EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in@SD" group-title="ALL INDIA FREE",Colors Cineplex Superhits (576p)
-http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
 #EXTINF:-1 tvg-id="ColorsGujarati.in@SD" group-title="ALL INDIA FREE",Colors Gujarati (396p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
 #EXTINF:-1 tvg-id="ColorsKannada.in@HD" group-title="ALL INDIA FREE",Colors Kannada HD (1080i)
@@ -756,8 +729,6 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlis
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorsMENA.in@HD" group-title="ALL INDIA FREE",Colors MENA HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ColorsRishtey.in@SD" group-title="ALL INDIA FREE",Colors Rishtey (576p)
-http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
 #EXTINF:-1 tvg-id="ColorsRishteyAmericas.in@SD" group-title="ALL INDIA FREE",Colors Rishtey Americas (396p)
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorsSuper.in@SD" group-title="ALL INDIA FREE",Colors Super (396p)
@@ -918,17 +889,9 @@ https://fta.ektv.in/live/578/master.m3u8
 #EXTINF:-1 tvg-id="DDMalayalam.in@SD" group-title="ALL INDIA FREE",DD Malayalam (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/680/master.m3u8
-#EXTINF:-1 tvg-id="DDManipur.in@SD" group-title="ALL INDIA FREE",DD Manipur (576p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/671/master.m3u8
 #EXTINF:-1 tvg-id="DDMizoram.in@SD" group-title="ALL INDIA FREE",DD Mizoram (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/381/master.m3u8
-#EXTINF:-1 tvg-id="DDNagaland.in@SD" group-title="ALL INDIA FREE",DD Nagaland (576p)
-#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/670/master.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@SD" group-title="ALL INDIA FREE",DD National (576p)
-http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass
 #EXTINF:-1 tvg-id="DDNational.in@HD" group-title="ALL INDIA FREE",DD National HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/15/master.m3u8
@@ -950,8 +913,6 @@ https://fta.ektv.in/live/117/117_0.m3u8
 https://fta.ektv.in/live/384/master.m3u8
 #EXTINF:-1 tvg-id="DDOdia.in@SD" group-title="ALL INDIA FREE",DD Odia (576p)
 https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8
-#EXTINF:-1 tvg-id="DDPunjabi.in@SD" group-title="ALL INDIA FREE",DD Punjabi (576p)
-http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
 #EXTINF:-1 tvg-id="DDPunjabi.in@SD" group-title="ALL INDIA FREE",DD Punjabi (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/177/master.m3u8
@@ -979,9 +940,6 @@ https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
 https://fta.ektv.in/live/679/master.m3u8
 #EXTINF:-1 tvg-id="DDTamil.in@HD" group-title="ALL INDIA FREE",DD Tamil HD (1080p)
 https://cdn.pishow.tv/ott/live/1737/master.m3u8
-#EXTINF:-1 tvg-id="DDTripura.in@SD" group-title="ALL INDIA FREE",DD Tripura (576p)
-#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/661/master.m3u8
 #EXTINF:-1 tvg-id="DDUrdu.in@SD" group-title="ALL INDIA FREE",DD Urdu (576p)
 https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 #EXTINF:-1 tvg-id="DDUttarPradesh.in@SD" group-title="ALL INDIA FREE",DD Uttar Pradesh (576p)
@@ -1186,8 +1144,6 @@ https://fta.ektv.in/live/188/master.m3u8
 #EXTINF:-1 tvg-id="FaktMarathi.in@SD" group-title="ALL INDIA FREE",Fakt Marathi (576p)
 https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8
 #EXTINF:-1 tvg-id="FashionTV.in@SD" group-title="ALL INDIA FREE",FashionTV (576p)
-http://163.61.226.31:9981/stream/channelid/448803688?profile=pass
-#EXTINF:-1 tvg-id="FashionTV.in@SD" group-title="ALL INDIA FREE",FashionTV (576p)
 http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
 #EXTINF:-1 tvg-id="FashionTV.in@SD" group-title="ALL INDIA FREE",FashionTV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -1260,8 +1216,6 @@ https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
 #EXTINF:-1 tvg-id="GlobeTV.in@SD" group-title="ALL INDIA FREE",Globe TV (720p)
 https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
 #EXTINF:-1 tvg-id="Goldmines.in@SD" group-title="ALL INDIA FREE",Goldmines (576p)
-http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
-#EXTINF:-1 tvg-id="Goldmines.in@SD" group-title="ALL INDIA FREE",Goldmines (576p)
 https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 #EXTINF:-1 tvg-id="Goldmines.in@SD" group-title="ALL INDIA FREE",Goldmines (576p)
 https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
@@ -1279,8 +1233,6 @@ https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesAction.in@SD" group-title="ALL INDIA FREE",Goldmines Action (576p)
 https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" group-title="ALL INDIA FREE",Goldmines Bollywood (576p)
-http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
-#EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" group-title="ALL INDIA FREE",Goldmines Bollywood (576p)
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" group-title="ALL INDIA FREE",Goldmines Bollywood (576p)
 https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
@@ -1288,8 +1240,6 @@ https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" group-title="ALL INDIA FREE",Goldmines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="GoldminesMovies.in@SD" group-title="ALL INDIA FREE",Goldmines Movies (576p)
-http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
 #EXTINF:-1 tvg-id="GoldminesMovies.in@SD" group-title="ALL INDIA FREE",Goldmines Movies (576p)
 https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesMovies.in@SD" group-title="ALL INDIA FREE",Goldmines Movies (576p)
@@ -1409,8 +1359,6 @@ https://fta.ektv.in/live/259/master.m3u8
 https://fta.ektv.in/live/617/master.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaTV.in@SD" group-title="ALL INDIA FREE",Hare Krsna TV (576p)
 https://mumt05.tangotv.in/87NeALx2HAREKRSNA/index.m3u8
-#EXTINF:-1 tvg-id="HarvestTV.in@SD" group-title="ALL INDIA FREE",Harvest TV (1080p)
-https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in@SD" group-title="ALL INDIA FREE",Harvest TV (720p)
 https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in@SD" group-title="ALL INDIA FREE",Harvest TV (576p)
@@ -1451,8 +1399,6 @@ https://mumt04.tangotv.in/m18aqlK4HINDIKHABAR/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/hindikhabar/playlist.m3u8
 #EXTINF:-1 tvg-id="HindiKhabar.in@SD" group-title="ALL INDIA FREE",Hindi Khabar (576p) [Geo-blocked]
 https://tvsen7.aynaott.com/HindiKhabar/index.m3u8
-#EXTINF:-1 tvg-id="HinduDharmam.in@SD" group-title="ALL INDIA FREE",Hindu Dharmam (1080p)
-https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8
 #EXTINF:-1 tvg-id="HinduDharmam.in@SD" group-title="ALL INDIA FREE",Hindu Dharmam (576p)
 https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
 #EXTINF:-1 tvg-id="HinduDharmam.in@SD" group-title="ALL INDIA FREE",Hindu Dharmam (576p)
@@ -1493,8 +1439,6 @@ https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playli
 https://yuppnimresmum.akamaized.net/28072023/smil:hosanna.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="HosannaTV.in@Global" group-title="ALL INDIA FREE",Hosanna TV Global
 https://ktismaservers.in:3349/live/hosannatvlive.m3u8
-#EXTINF:-1 tvg-id="HosannaTV.in@Hindi" group-title="ALL INDIA FREE",Hosanna TV Hindi (720p)
-https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
 #EXTINF:-1 tvg-id="HosannaTV.in@Hindi" group-title="ALL INDIA FREE",Hosanna TV Hindi
 https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
 #EXTINF:-1 tvg-id="HSTV.in@SD" group-title="ALL INDIA FREE",HSTV (720p)
@@ -1620,8 +1564,6 @@ https://fta.ektv.in/live/160/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8
 #EXTINF:-1 tvg-id="IsaiAruvi.in@SD" group-title="ALL INDIA FREE",Isai Aruvi (396p)
 https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
-#EXTINF:-1 tvg-id="IshwarBhaktiTV.in@SD" group-title="ALL INDIA FREE",Ishwar Bhakti TV (720p)
-https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="IshwarBhaktiTV.in@SD" group-title="ALL INDIA FREE",Ishwar Bhakti TV (576p)
 https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
 #EXTINF:-1 tvg-id="JaiMaharashtra.in@SD" group-title="ALL INDIA FREE",Jai Maharashtra (576p)
@@ -1649,8 +1591,6 @@ https://mumt03.tangotv.in/Dsly5z3HJANAMTV/index.m3u8
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/janamtv_nim_https/140622/janamtv/playlist.m3u8
 #EXTINF:-1 tvg-id="JanamTV.in@SD" group-title="ALL INDIA FREE",Janam TV (576p)
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/janamtv_nim_https/140622/janamtvdev/playlist.m3u8
-#EXTINF:-1 tvg-id="JantaTV.in@SD" group-title="ALL INDIA FREE",Janta TV (1080p)
-https://live.jswk.online/IK_RTPM/live/index.m3u8
 #EXTINF:-1 tvg-id="JantaTV.in@SD" group-title="ALL INDIA FREE",Janta TV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/106/106_0.m3u8
@@ -1760,10 +1700,6 @@ https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8
 https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
 #EXTINF:-1 tvg-id="KarnatakaNewsBeat.in@SD" group-title="ALL INDIA FREE",Karnataka News Beat (1080p)
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d0f1a078-3293-4f87-80ac-34cff3279b0d/index.m3u8
-#EXTINF:-1 tvg-id="KasargodVision.in@SD" group-title="ALL INDIA FREE",Kasargod Vision (576p)
-https://live.skystream.in/live/kasaragodvsn/index.m3u8
-#EXTINF:-1 tvg-id="KashishNews.in@SD" group-title="ALL INDIA FREE",Kashish News (576p)
-https://cdn.pishow.tv/ott/live/1471/master.m3u8
 #EXTINF:-1 tvg-id="KashishNews.in@SD" group-title="ALL INDIA FREE",Kashish News (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 #EXTINF:-1 tvg-id="KashishNews.in@SD" group-title="ALL INDIA FREE",Kashish News (576p)
@@ -1777,8 +1713,6 @@ https://cdn.pishow.tv/ott/live/1237/master.m3u8
 https://stream.ottlive.co.in/kbcnews/index.m3u8
 #EXTINF:-1 tvg-id="KBPTimes.in@SD" group-title="ALL INDIA FREE",KBP Times (1080p)
 https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-#EXTINF:-1 tvg-id="KCLTV.in@SD" group-title="ALL INDIA FREE",KCL TV (720p)
-https://kcltv.livebox.co.in/kclhls/live.m3u8
 #EXTINF:-1 tvg-id="KCNKasargod.in@SD" group-title="ALL INDIA FREE",KCN Kasargod (576p)
 https://live.skystream.in/live/kcnksrgod/index.m3u8
 #EXTINF:-1 tvg-id="KeralaTodayTV.in@SD" group-title="ALL INDIA FREE",Kerala Today TV (1080p)
@@ -1975,8 +1909,6 @@ https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanGrand.in@SD" group-title="ALL INDIA FREE",Manoranjan Grand (576p)
 https://streams.tangotv.in/MANORANJANGRAND/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" group-title="ALL INDIA FREE",Manoranjan Movies (576p)
-http://163.61.226.31:9981/stream/channelid/509213855?profile=pass
-#EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" group-title="ALL INDIA FREE",Manoranjan Movies (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/47/47_0.m3u8
 #EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" group-title="ALL INDIA FREE",Manoranjan Movies (576p)
@@ -2152,10 +2084,6 @@ http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-id="MTV.in@SD" group-title="ALL INDIA FREE",MTV (396p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV.in@HD" group-title="ALL INDIA FREE",MTV HD (396p)
-#EXTVLCOPT:http-referrer=https://bhoomtv.me/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
 #EXTINF:-1 tvg-id="MTV.in@International" group-title="ALL INDIA FREE",MTV International (576p)
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -2192,8 +2120,6 @@ https://namdhari.tv/live/sbs1.m3u8
 https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NammaBangalore.in@SD" group-title="ALL INDIA FREE",Namma Bangalore (1080p)
 https://stream.ottlive.co.in/nammatv/index.m3u8
-#EXTINF:-1 tvg-id="NanaksarLive.in@SD" group-title="ALL INDIA FREE",Nanaksar Live (720p)
-https://mumt01.tangotv.in/O5aw8Zn3NANAKSARLIVE/index.m3u8
 #EXTINF:-1 tvg-id="NanaksarLive.in@SD" group-title="ALL INDIA FREE",Nanaksar Live (720p)
 https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="NandighoshaTV.in@SD" group-title="ALL INDIA FREE",Nandighosha TV (576p)
@@ -2420,8 +2346,6 @@ https://tvsen5.aynaott.com/News24/index.m3u8
 https://fta.ektv.in/live/303/master.m3u8
 #EXTINF:-1 tvg-id="News24MPChhattisgarh.in@SD" group-title="ALL INDIA FREE",News 24 MP & Chhattisgarh (576p)
 https://mumt04.tangotv.in/m18aqlK4NEWS24MPCG/index.m3u8
-#EXTINF:-1 tvg-id="NewsAdda.in@SD" group-title="ALL INDIA FREE",News Adda (720p)
-https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8
 #EXTINF:-1 tvg-id="NewsCapitalGujarat.in@SD" group-title="ALL INDIA FREE",News Capital Gujarat (1080p)
 https://newscapital.com/hls/main4/stream.m3u8
 #EXTINF:-1 tvg-id="NewsCapitalMarket.in@SD" group-title="ALL INDIA FREE",News Capital Market (1080p)
@@ -2561,8 +2485,6 @@ https://stream.ottlive.co.in/nktv/index.m3u8
 https://d2gvyg6lvauoko.cloudfront.net/230226/nktv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="NKTV24x7.in@SD" group-title="ALL INDIA FREE",NK TV 24x7 (576p)
 https://mumt05.tangotv.in/87NeALx2NKTVPLUS/index.m3u8
-#EXTINF:-1 tvg-id="NKTVBangla.in@SD" group-title="ALL INDIA FREE",NK TV Bangla (1080p)
-https://nktv.smartstream.video/smartstream-us/nkbangla/nkbangla/playlist.m3u8
 #EXTINF:-1 tvg-id="NKTVBangla.in@SD" group-title="ALL INDIA FREE",NK TV Bangla (576p)
 https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8
 #EXTINF:-1 tvg-id="NKRTVKannada.in@SD" group-title="ALL INDIA FREE",NKR TV Kannada (1080p)
@@ -2573,8 +2495,6 @@ https://vglivessai.akamaized.net/ptnr-lg/title-NKR_TV/sg/v1/master/611d79b11b77e
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8
 #EXTINF:-1 tvg-id="NKRTVKannada.in@SD" group-title="ALL INDIA FREE",NKR TV Kannada (576p)
 https://mumt05.tangotv.in/87NeALx2NKRTV/index.m3u8
-#EXTINF:-1 tvg-id="NMMediaChannelHD.in@SD" group-title="ALL INDIA FREE",NM Media Channel HD (1080p)
-https://live.skystream.in/live/newmedia2924/index.m3u8
 #EXTINF:-1 tvg-id="NonStopBharat.in@SD" group-title="ALL INDIA FREE",Non Stop Bharat (576p)
 https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
 #EXTINF:-1 tvg-id="NonStopBharat.in@SD" group-title="ALL INDIA FREE",Non Stop Bharat (576p)
@@ -2878,8 +2798,6 @@ https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8
 https://stream.ottlive.co.in/pulse24news/index.m3u8
 #EXTINF:-1 tvg-id="PunjabPlus.in@SD" group-title="ALL INDIA FREE",Punjab Plus (1080p)
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
-#EXTINF:-1 tvg-id="PunjabiBeatsHD.in@HD" group-title="ALL INDIA FREE",Punjabi Beats HD (576p)
-https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiHits.in@SD" group-title="ALL INDIA FREE",Punjabi Hits (1080p)
 https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiHits.in@SD" group-title="ALL INDIA FREE",Punjabi Hits (1080p)
@@ -2916,8 +2834,6 @@ https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PuthuyugamTV.in@SD" group-title="ALL INDIA FREE",Puthuyugam TV (576p)
 https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
-#EXTINF:-1 tvg-id="QTV.in@SD" group-title="ALL INDIA FREE",Q TV (576p)
-http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
 #EXTINF:-1 tvg-id="QTV.in@SD" group-title="ALL INDIA FREE",Q TV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/25/master.m3u8
@@ -3024,8 +2940,6 @@ https://fta.ektv.in/live/663/master.m3u8
 #EXTINF:-1 tvg-id="RepublicBangla.in@SD" group-title="ALL INDIA FREE",Republic Bangla (576p)
 https://streams.tangotv.in/RBANGLA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="RepublicBharat.in@SD" group-title="ALL INDIA FREE",Republic Bharat (576p)
-http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass
-#EXTINF:-1 tvg-id="RepublicBharat.in@SD" group-title="ALL INDIA FREE",Republic Bharat (576p)
 https://cdn.pishow.tv/ott/live/1053/master.m3u8
 #EXTINF:-1 tvg-id="RepublicBharat.in@SD" group-title="ALL INDIA FREE",Republic Bharat (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -3112,8 +3026,6 @@ https://fta.ektv.in/live/340/master.m3u8
 https://fta.ektv.in/live/620/master.m3u8
 #EXTINF:-1 tvg-id="SadhnaNewsMadhyaPradeshChhattisgarh.in@SD" group-title="ALL INDIA FREE",Sadhna News Madhya Pradesh/Chhattisgarh (576p)
 https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
-#EXTINF:-1 tvg-id="SadhnaPlusNews.in@SD" group-title="ALL INDIA FREE",Sadhna Plus News (720p)
-https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SadhnaPlusNews.in@SD" group-title="ALL INDIA FREE",Sadhna Plus News (576p)
 https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8
 #EXTINF:-1 tvg-id="SadhnaTV.in@SD" group-title="ALL INDIA FREE",Sadhna TV (576p)
@@ -3209,9 +3121,6 @@ https://sanjhatv.kableone.com/sanjhatv/master.m3u8
 https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
 #EXTINF:-1 tvg-id="SankaraTV.in@SD" group-title="ALL INDIA FREE",Sankara TV (576p)
 https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
-#EXTINF:-1 tvg-id="SansadTV1.in@SD" group-title="ALL INDIA FREE",Sansad TV 1 (1080p)
-#EXTVLCOPT:http-referrer=https://webcast.gov.in/
-https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
 #EXTINF:-1 tvg-id="SansadTV1.in@HD" group-title="ALL INDIA FREE",Sansad TV 1 HD (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
 #EXTINF:-1 tvg-id="SansadTV1.in@HD" group-title="ALL INDIA FREE",Sansad TV 1 HD (1080p)
@@ -3240,8 +3149,6 @@ https://fta.ektv.in/live/165/master.m3u8
 https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8
 #EXTINF:-1 tvg-id="SanskarUSA.in@SD" group-title="ALL INDIA FREE",Sanskar USA (1080p)
 https://d2netiedy8cz3x.cloudfront.net/out/v1/9bf6fa4ac8d6432cb98da13b121ba3c2/index.m3u8
-#EXTINF:-1 tvg-id="SanskarWebTV.in@SD" group-title="ALL INDIA FREE",Sanskar Web TV (1080p)
-https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8
 #EXTINF:-1 tvg-id="SantvaniChannel.in@SD" group-title="ALL INDIA FREE",Santvani Channel (720p)
 https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="SantvaniChannel.in@SD" group-title="ALL INDIA FREE",Santvani Channel (576p)
@@ -3267,12 +3174,6 @@ https://d2vfwvjxwtwq1t.cloudfront.net/out/v1/6b24239d5517495b986e7705490c6e65/in
 #EXTINF:-1 tvg-id="SatsangTV.in@SD" group-title="ALL INDIA FREE",Satsang TV (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/341/master.m3u8
-#EXTINF:-1 tvg-id="SatsangWebTV.in@SD" group-title="ALL INDIA FREE",Satsang Web TV (1080p)
-https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8
-#EXTINF:-1 tvg-id="ShaheedanLive.in@SD" group-title="ALL INDIA FREE",Shaheedan Live (576p)
-https://mumt06.tangotv.in/qYyB8fXVSHAHEEDDANLIVE/index.m3u8
-#EXTINF:-1 tvg-id="ShaheedanShahib.in@SD" group-title="ALL INDIA FREE",Shaheedan Shahib (576p)
-https://mumt03.tangotv.in/Dsly5z3HSHAHEEDBABADEEPSINGH/index.m3u8
 #EXTINF:-1 tvg-id="Shalom.in@SD" group-title="ALL INDIA FREE",Shalom (1080p)
 https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Shalom.in@SD" group-title="ALL INDIA FREE",Shalom (576p)
@@ -3291,8 +3192,6 @@ https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SharnamTV.in@SD" group-title="ALL INDIA FREE",Sharnam TV (576p)
 https://mumt06.tangotv.in/qYyB8fXVSHARNAMTV/index.m3u8
-#EXTINF:-1 tvg-id="ShekinahTV.in@SD" group-title="ALL INDIA FREE",Shekinah TV (1080p)
-https://livetv.timeiptv.in/ShekinahNewsIndia/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ShekinahTV.in@SD" group-title="ALL INDIA FREE",Shekinah TV (576p)
 https://cdn.pishow.tv/ott/live/447/master.m3u8
 #EXTINF:-1 tvg-id="ShekinahTV.in@SD" group-title="ALL INDIA FREE",Shekinah TV (576p)
@@ -3337,8 +3236,6 @@ https://fta.ektv.in/live/258/master.m3u8
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooUmang.in@SD" group-title="ALL INDIA FREE",Shemaroo Umang (576p)
 https://streams.tangotv.in/SHEMAROOUMANG/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="ShikshaTV.in@SD" group-title="ALL INDIA FREE",Shiksha TV (720p)
-http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8
 #EXTINF:-1 tvg-id="ShreeHazurSahibji.in@SD" group-title="ALL INDIA FREE",Shree Hazur Sahibji (720p)
 https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ShreeSanatanTV.in@SD" group-title="ALL INDIA FREE",Shree Sanatan TV (720p)
@@ -3374,8 +3271,6 @@ https://fta.ektv.in/live/627/master.m3u8
 https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8
 #EXTINF:-1 tvg-id="ShubhsandeshTV.in@SD" group-title="ALL INDIA FREE",Shubhsandesh TV (720p) [Not 24/7]
 https://6284rn2xr7xv-hls-live.wmncdn.net/shubhsandeshtv1/live123.stream/index.m3u8
-#EXTINF:-1 tvg-id="SikhRatnavali.in@SD" group-title="ALL INDIA FREE",Sikh Ratnavali (1080p)
-https://livetv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8
 #EXTINF:-1 tvg-id="SindhTV.in@SD" group-title="ALL INDIA FREE",Sindh TV (720p)
 https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="SiriKannada.in@SD" group-title="ALL INDIA FREE",Siri Kannada (576p)
@@ -3386,8 +3281,6 @@ https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
 https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8
 #EXTINF:-1 tvg-id="SirippoliTV.in@SD" group-title="ALL INDIA FREE",Sirippoli TV (576p)
 https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
-#EXTINF:-1 tvg-id="SITI24x7.in@SD" group-title="ALL INDIA FREE",SITI 24x7 (1080p)
-https://www.schannels.in/SITI24X7_1/index.m3u8
 #EXTINF:-1 tvg-id="SivanTempleTV.in@SD" group-title="ALL INDIA FREE",Sivan Temple TV (720p)
 https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="SohamTV.in@SD" group-title="ALL INDIA FREE",Soham TV (576p)
@@ -3408,16 +3301,8 @@ http://103.165.93.31:8095/sonyAath/index.m3u8
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyMax.in@SD" group-title="ALL INDIA FREE",Sony Max (720p)
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1 tvg-id="SonyPal.in@SD" group-title="ALL INDIA FREE",Sony Pal (576p)
-http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
-#EXTINF:-1 tvg-id="SonySportsTen2.in@SD" group-title="ALL INDIA FREE",Sony Sports Ten 2 (1080p)
-http://103.16.24.4:8083/6.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" group-title="ALL INDIA FREE",Sony Sports Ten 3 Hindi (1080p)
 https://r2.amml.in/sony-ten-3-hd/live.m3u8
-#EXTINF:-1 tvg-id="SonyWah.in@SD" group-title="ALL INDIA FREE",Sony Wah (576p)
-http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
-#EXTINF:-1 tvg-id="SonyYay.in@SD" group-title="ALL INDIA FREE",Sony Yay! (1080p)
-https://r2.amml.in/sony-yay/live.m3u8
 #EXTINF:-1 tvg-id="SouthStation.in@HD" group-title="ALL INDIA FREE",South Station (1080p)
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 #EXTINF:-1 tvg-id="SouthVision.in@SD" group-title="ALL INDIA FREE",South Vision (1080p)
@@ -3446,14 +3331,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD" group-title="ALL INDIA FREE",Star Sports Khel (1080p)
 http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 tvg-id="StarUtsav.in@SD" group-title="ALL INDIA FREE",Star Utsav (576p)
-http://163.61.226.31:9981/stream/channelid/894286890?profile=pass
-#EXTINF:-1 tvg-id="StarUtsavMovies.in@SD" group-title="ALL INDIA FREE",Star Utsav Movies (576p)
-http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 #EXTINF:-1 tvg-id="StarVijay.in@UK" group-title="ALL INDIA FREE",Star Vijay (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Starnet.in@SD" group-title="ALL INDIA FREE",Starnet (480p)
-https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8
 #EXTINF:-1 tvg-id="SteelbirdMusic.in@SD" group-title="ALL INDIA FREE",Steelbird Music (720p) [Not 24/7]
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 #EXTINF:-1 tvg-id="StudioOnePlus.in@SD" group-title="ALL INDIA FREE",Studio One + (576p)
@@ -3549,10 +3428,6 @@ http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 #EXTINF:-1 tvg-id="SwastikStories.in@SD" group-title="ALL INDIA FREE",Swastik Stories (1080p)
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
-#EXTINF:-1 tvg-id="SwastikTV.in@SD" group-title="ALL INDIA FREE",Swastik TV (720p)
-https://server.playontv.in/swastiktv/index.m3u8
-#EXTINF:-1 tvg-id="SwatantraTV.in@SD" group-title="ALL INDIA FREE",Swatantra TV (1080p)
-https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
 #EXTINF:-1 tvg-id="TNews.in@SD" group-title="ALL INDIA FREE",T News (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/693/master.m3u8
@@ -3798,8 +3673,6 @@ https://stream.ottlive.co.in/utvtamil/index.m3u8
 #EXTINF:-1 tvg-id="UltimateTV.in@SD" group-title="ALL INDIA FREE",Ultimate TV (576p)
 https://mumbai-edge.smartplaytv.in/utv/index.m3u8
 #EXTINF:-1 tvg-id="UniqueTV.in@SD" group-title="ALL INDIA FREE",Unique TV (576p)
-http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
-#EXTINF:-1 tvg-id="UniqueTV.in@SD" group-title="ALL INDIA FREE",Unique TV (576p)
 #EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/688/master.m3u8
 #EXTINF:-1 tvg-id="UniqueTV.in@SD" group-title="ALL INDIA FREE",Unique TV (576p)
@@ -3891,8 +3764,6 @@ https://stream.ottlive.co.in/vistaartv/index.m3u8
 https://fta.ektv.in/live/734/master.m3u8
 #EXTINF:-1 tvg-id="VistaarNews.in@SD" group-title="ALL INDIA FREE",Vistaar News (576p)
 https://vistaarnews.com/livetv-stream/test.m3u8
-#EXTINF:-1 tvg-id="VTU.in@SD" group-title="ALL INDIA FREE",VTU (1080p)
-https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8
 #EXTINF:-1 tvg-id="VTVNews.in@SD" group-title="ALL INDIA FREE",VTV News (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
 #EXTINF:-1 tvg-id="VTVNews.in@SD" group-title="ALL INDIA FREE",VTV News (576p)
@@ -3909,8 +3780,6 @@ https://online.wayanadvision.in/hls/wayanadvision.m3u8
 https://online.wayanadvision.in/hls/wvmovies.m3u8
 #EXTINF:-1 tvg-id="WayanadVisionPlus.in@SD" group-title="ALL INDIA FREE",Wayanad Vision Plus (720p)
 https://online.wayanadvision.in/hls/streaming1.m3u8
-#EXTINF:-1 tvg-id="WinTV.in@SD" group-title="ALL INDIA FREE",Win TV (576p)
-https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8
 #EXTINF:-1 tvg-id="WinTV.in@SD" group-title="ALL INDIA FREE",Win TV (576p)
 https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8
 #EXTINF:-1 tvg-id="WION.in@SD" group-title="ALL INDIA FREE",WION (1080p)
@@ -3974,8 +3843,6 @@ https://streams.tangotv.in/ZEE24TAAS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ZeeAction.in@SD" group-title="ALL INDIA FREE",Zee Action (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/270/270_0.m3u8
-#EXTINF:-1 tvg-id="ZeeBangla.in@SD" group-title="ALL INDIA FREE",Zee Bangla (1080p)
-http://103.16.24.4:8083/10.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" group-title="ALL INDIA FREE",Zee Bangla HD (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" group-title="ALL INDIA FREE",Zee Bangla HD (720p) [Geo-blocked]
@@ -4034,12 +3901,6 @@ https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
 #EXTINF:-1 tvg-id="ZeeSouthFlix.in@HD" group-title="ALL INDIA FREE",Zee South Flix (1080p)
 https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeTamil.in@SD" group-title="ALL INDIA FREE",Zee Tamil (576p) [Geo-blocked]
-https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Tamil/dash/drm/index.mpd
-#EXTINF:-1 tvg-id="ZeeTamil.in@HD" group-title="ALL INDIA FREE",Zee Tamil HD (720p)
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeTelugu.in@HD" group-title="ALL INDIA FREE",Zee Telugu HD (720p)
-https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTelugu.in@HD" group-title="ALL INDIA FREE",Zee Telugu HD (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTeluguNews.in@SD" group-title="ALL INDIA FREE",Zee Telugu News (720p)
@@ -4186,584 +4047,6 @@ https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/
 https://smr-runntv-blywd.cdn.runn.tv/shemaroo/stream/smrbol/playlist.m3u8
 #EXTINF:-1 group-title="Shemaroo" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRFGN/Web/thumbnail/logo_web.png" ,Shemaroo FilmiGaane
 ======================================================================= SKY GO==================================================================================================
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1001652520DD_TRIPURA__1_.webp" tvg-id="10605" , 9X JALWA
-https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/19506022848783082819X_JHAKAS.webp" tvg-id="10606" , 9X JHAKAS
-https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/6041427509XM.webp" tvg-id="10591" , 9XM
-https://wiselp.wiseplayout.com/9XM/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/107294214421349077939X_TASHAN.webp" tvg-id="10607" , 9X TASHAN
-https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/317045659DD_TRIPURA__2_.webp" tvg-id="10608" , AAJ TAK
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7b044d82f0bc462b8be3e2dec0bf2bd2/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1693877778Frame_1597877912.webp" tvg-id="10546" , GOOD NEWS TODAY
-https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/925545393ABP_NEWS.webp" tvg-id="10549" , ABP NEWS
-https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/682104833IBC_24.webp" tvg-id="10594" ,IBC24
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/921001071Navbharat.webp" tvg-id="10585" ,Times Now Navbharat
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/192194567NDTV_INDIA.webp" tvg-id="10593" ,null
-https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1862093768NEWS24_THINK_FIRST.webp" tvg-id="10554" ,NEWS 24
-https://bagnetwork.digivive.com/hlslive/Admin/px09241091/live/News24liveB/master_1.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1518387989NEWS_NATION.webp" tvg-id="10552" ,NEWS NATION
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1431023118News_18_india.webp" tvg-id="10590" ,NEWS 18 INDIA
-https://n18syndication-prasar-bharati.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/2122233949download__6_.webp" tvg-id="10827" ,Republic TV Bharat
-https://d2lk5u59tns74c.cloudfront.net/out/v1/7e8b490d6b9c4013a3e3e874aa352212/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/332387229REPUBLIC_TV.webp" tvg-id="10551" ,R Republic
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/896613924Tv9_bharatvarsha.webp" tvg-id="10595" ,TV9 Bharatvarsh
-https://vg-tv9live.akamaized.net/ptnr-dd_free_dish/title-TV9_Bharatvarsh_DD/vglive-sk-501555/playlist.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1245247643INDIA_TODAY_TV______720x405.webp" tvg-id="10595" ,India Today
-https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/269746116Frame_1597877911.webp" tvg-id="10545" ,B4U Music
-https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1799055944B4U_BHOJPURI.webp" tvg-id="10543" ,B4U Bhojpuri
-https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/64260670Frame_1597877910.webp" tvg-id="10544" ,B4U KADAK
-https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1777577447Frame_1597877909.webp" tvg-id="10548" ,B4U Movies
-https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1546759719Mastiii_Logo_-_1920x1080.webp" tvg-id="10651" ,MASTII
-https://sablive-ddpb.akamaized.net/mastii/playlist.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/888970933Dabangg_Logo_-_1920x1080.webp" tvg-id="10598" ,DABANNG
-https://sablive-ddpb.akamaized.net/dabangg/playlist.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/659096870E_24.webp" tvg-id="10596" ,E24
-https://bagnetwork.digivive.com/hlslive/Admin/px09241091/live/E24LiveB/master_1.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/179172006Gangaur_webp.webp" tvg-id="10932" ,Gangaur
-https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1063894804Maiboli_Logo_-_1920x1080.webp" tvg-id="10649" ,MAIBOLI
-https://sablive-ddpb.akamaized.net/maiboli/playlist.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/2073643161PTC-Music.webp" tvg-id="15037" , PTC MUSIC
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/1874629704DIVYA.webp" tvg-id="10550" , DIVYA
-https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/111206065DD_TRIPURA-4.webp" tvg-id="10610" , Sanskar
-https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8
-#EXTINF:-1 group-title="Waves" tvg-logo="https://prodcdn1.wavespb.com/shows/thumbnail/896293492DD_TRIPURA-5.webp" tvg-id="10611" , SATSANG
-=============================================================Xiaomi TV =======================================================================================================================
-#EXTINF:-1 group-title="Xiaomi TV" ,B4U Movies
-https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,B4U Kadak
-https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Saga Music HD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusic-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Saga Music Haryanvi
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusicharyanvi-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,YRF Music
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,ABP News
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-abpnews-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,India TV Asia
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-indiatv-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,India TV
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvlive-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,India TV Speed News Asia
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatv-speed-mi-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,India TV Speed News
-https://amg01550-amg01550c3-xiaomi-in-4367.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvspeednews-xiaomiin/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,India TV Aap Ki Adalat
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatv-aapkiadalat-mi-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,TV9 Bharatvarsh
-https://amg01106-tv9-amg01106c2-xiaomi-in-1187.playouts.now.amagi.tv/playlist/amg01106-tv9fast-tv9bharatvarsh-xiaomiin/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Zee News
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zeenews-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,News 18 India
-https://amg00866-amg00866c1-xiaomi-in-3511.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,CNN News 18
-https://amg00866-amg00866c5-xiaomi-in-3550.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,CNBC TV 18
-https://amg00866-amg00866c2-xiaomi-in-3516.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Wion
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zeewion-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,ABP Gaanga
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-abpganga-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,ABP Sanjha
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-abpsanjha-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Zee BH/JK
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zeebihar-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Zee Business
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zeebusiness-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,News 18 MP/JK
-https://amg00866-amg00866c3-xiaomi-in-3553.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,News 18 UP/UK
-https://amg00866-amg00866c4-xiaomi-in-3552.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Now 70
-https://lightning-now70s-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Now 80
-https://lightning-now80s-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Now 90
-https://lightning-now90s-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Arirang Korea
-https://amg02040-amg02040c6-xiaomi-international-5845.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Trailers UK
-https://amg01821-lovetv-amg01821c3-xiaomi-international-656.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-trailersuk-xiaomiinternational/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Super Simple Songs
-https://janson-supersimplesongs-1-eu.xiaomi.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Xiaomi TV" ,Drone TV
-================================================================Pakistan ==========================================================================================================
-
-
-
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/rkpgdq.png" tvg-id="15" tvg-name="zee-punjab-haryana-himachal" , Zee Punjab Haryana Himachal
-https://in1.sunilprasad.com.np/yuppLive/zee-punjab-haryana-himachal/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/uudnpd.png" tvg-id="27" tvg-name="zee-salaam" , Zee Salaam
-https://in1.sunilprasad.com.np/yuppLive/zee-salaam/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/nktv.png" tvg-id="312" tvg-name="nktv" , NKTV
-https://in1.sunilprasad.com.np/yuppLive/nktv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/protidin-time.png" tvg-id="109" tvg-name="protidin-time" , Protidin Time
-https://in1.sunilprasad.com.np/yuppLive/protidin-time/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/news-tamil.jpeg" tvg-id="317" tvg-name="news-tamil" , News Tamil
-https://in1.sunilprasad.com.np/yuppLive/news-tamil/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/polimer-news.png" tvg-id="184" tvg-name="polimer-news" , Polimer News
-https://in1.sunilprasad.com.np/yuppLive/polimer-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/puthiya-thalaimurai.png" tvg-id="175" tvg-name="puthiya-thalaimurai" , Puthiya Thalaimurai
-https://in1.sunilprasad.com.np/yuppLive/puthiya-thalaimurai/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/seithigal-tv.png" tvg-id="119" tvg-name="seithigal-tv" , Seithigal TV
-https://in1.sunilprasad.com.np/yuppLive/seithigal-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vmbjeu.png" tvg-id="282" tvg-name="asianet-news-india" , Asianet News India
-https://in1.sunilprasad.com.np/yuppLive/asianet-news-india/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/24.png" tvg-id="218" tvg-name="24" , 24
-https://in1.sunilprasad.com.np/yuppLive/24/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/reporter-tv.png" tvg-id="140" tvg-name="reporter-tv" , Reporter TV
-https://in1.sunilprasad.com.np/yuppLive/reporter-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/pnahka.png" tvg-id="170" tvg-name="manorama-news" , Manorama News
-https://in1.sunilprasad.com.np/yuppLive/manorama-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mathrubhumi-news.png" tvg-id="174" tvg-name="mathrubhumi-news" , Mathrubhumi News
-https://in1.sunilprasad.com.np/yuppLive/mathrubhumi-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/janam-tv.png" tvg-id="182" tvg-name="janam-tv" , Janam TV
-https://in1.sunilprasad.com.np/yuppLive/janam-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ayrbqa.png" tvg-id="153" tvg-name="argus-news" , Argus News
-https://in1.sunilprasad.com.np/yuppLive/argus-news/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/nandighosha-tv.png" tvg-id="185" tvg-name="nandighosha-tv" , Nandighosha TV
-https://in1.sunilprasad.com.np/yuppLive/nandighosha-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kalinga-tv.png" tvg-id="187" tvg-name="kalinga-tv" , Kalinga TV
-https://in1.sunilprasad.com.np/yuppLive/kalinga-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/oxsgsi.png" tvg-id="78" tvg-name="scifi-world" , Scifi World
-https://in1.sunilprasad.com.np/yuppLive/scifi-world/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/twazqd.png" tvg-id="63" tvg-name="encore" , Encore
-https://in1.sunilprasad.com.np/yuppLive/encore/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/iktjkc.png" tvg-id="53" tvg-name="danger-vision-tv" , Danger Vision TV
-https://in1.sunilprasad.com.np/yuppLive/danger-vision-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/wyuowl.png" tvg-id="95" tvg-name="mercury" , Mercury
-https://in1.sunilprasad.com.np/yuppLive/mercury/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/urban-action.png" tvg-id="60" tvg-name="urban-action" , Urban Action
-https://in1.sunilprasad.com.np/yuppLive/urban-action/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ggdzvt.png" tvg-id="88" tvg-name="the-explorers1" , The Explorers
-https://in1.sunilprasad.com.np/yuppLive/the-explorers1/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dxqsmq.png" tvg-id="45" tvg-name="bang-bang-tv" , Bang Bang TV
-https://in1.sunilprasad.com.np/yuppLive/bang-bang-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/yfbcof.png" tvg-id="59" tvg-name="voyages" , Voyages
-https://in1.sunilprasad.com.np/yuppLive/voyages/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lol-tv.png" tvg-id="90" tvg-name="lol-tv" , Lol TV
-https://in1.sunilprasad.com.np/yuppLive/lol-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/heartfelt-tv.png" tvg-id="71" tvg-name="heartfelt-tv" , Heartfelt TV
-https://in1.sunilprasad.com.np/yuppLive/heartfelt-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/trufa.png" tvg-id="62" tvg-name="trufa" , Trufa
-https://in1.sunilprasad.com.np/yuppLive/trufa/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vfjgky.png" tvg-id="93" tvg-name="love-2-hate-tv" , Love 2 Hate TV
-https://in1.sunilprasad.com.np/yuppLive/love-2-hate-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mbhcva.png" tvg-id="94" tvg-name="mundo-series" , Mundo Series
-https://in1.sunilprasad.com.np/yuppLive/mundo-series/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/uohdua.png" tvg-id="82" tvg-name="nitro-tv" , Nitro TV
-https://in1.sunilprasad.com.np/yuppLive/nitro-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/latino-classic-channel.png" tvg-id="89" tvg-name="latino-classic-channel" , Latino Classic Channel
-https://in1.sunilprasad.com.np/yuppLive/latino-classic-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mama-benz-tv.png" tvg-id="96" tvg-name="mama-benz-tv" , Mama Benz TV
-https://in1.sunilprasad.com.np/yuppLive/mama-benz-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/idvans.png" tvg-id="51" tvg-name="colour-blind" , Colour Blind
-https://in1.sunilprasad.com.np/yuppLive/colour-blind/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tlmbwv.png" tvg-id="56" tvg-name="edgy-tv" , Edgy TV
-https://in1.sunilprasad.com.np/yuppLive/edgy-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewwdxf.png" tvg-id="81" tvg-name="outer-vision-tv" , Outer Vision TV
-https://in1.sunilprasad.com.np/yuppLive/outer-vision-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/inxhvg.png" tvg-id="279" tvg-name="just-for-laughs-gags" , JUST FOR LAUGHS GAGS
-https://in1.sunilprasad.com.np/yuppLive/just-for-laughs-gags/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/xccrcr.png" tvg-id="255" tvg-name="awe-plus" , AWE PLUS
-https://in1.sunilprasad.com.np/yuppLive/awe-plus/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aqzbzc.png" tvg-id="261" tvg-name="brat-tv" , BRAT TV
-https://in1.sunilprasad.com.np/yuppLive/brat-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/eqiuvk.png" tvg-id="268" tvg-name="h2otv" , H2OTV
-https://in1.sunilprasad.com.np/yuppLive/h2otv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/wwlccy.png" tvg-id="269" tvg-name="kartoon-channel-worldwide" , KARTOON CHANNEL WORLDWIDE
-https://in1.sunilprasad.com.np/yuppLive/kartoon-channel-worldwide/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/chana-jor.png" tvg-id="288" tvg-name="chana-jor" , Chana Jor
-https://in1.sunilprasad.com.np/yuppLive/chana-jor/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/bollywood-masala.png" tvg-id="291" tvg-name="bollywood-masala" , Bollywood Masala
-https://in1.sunilprasad.com.np/yuppLive/bollywood-masala/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/desi-play-tv.png" tvg-id="131" tvg-name="desi-play-tv" , Desi Play TV
-https://in1.sunilprasad.com.np/yuppLive/desi-play-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sinxiy.png" tvg-id="47" tvg-name="bollywood-4u" , Bollywood 4U
-https://in1.sunilprasad.com.np/yuppLive/bollywood-4u/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tdkonc.png" tvg-id="262" tvg-name="comedy-tadka" , COMEDY TADKA
-https://in1.sunilprasad.com.np/yuppLive/comedy-tadka/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dayyvk.png" tvg-id="265" tvg-name="diy-art" , DIY ART
-https://in1.sunilprasad.com.np/yuppLive/diy-art/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/comedy-king.png" tvg-id="322" tvg-name="comedy-king" , Comedy King
-https://in1.sunilprasad.com.np/yuppLive/comedy-king/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ctvn-akd-plus.png" tvg-id="101" tvg-name="ctvn-akd-plus" , CTVN AKD Plus
-https://in1.sunilprasad.com.np/yuppLive/ctvn-akd-plus/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mahaa-max.png" tvg-id="305" tvg-name="mahaa-max" , Mahaa Max
-https://in1.sunilprasad.com.np/yuppLive/mahaa-max/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mana-tv-international.png" tvg-id="216" tvg-name="mana-tv-international" , Mana TV International
-https://in1.sunilprasad.com.np/yuppLive/mana-tv-international/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tana-prapancha-sahitya-vedika.png" tvg-id="198" tvg-name="tana-prapancha-sahitya-vedika" , TANA Prapancha Sahitya Vedika
-https://in1.sunilprasad.com.np/yuppLive/tana-prapancha-sahitya-vedika/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/prflqx.png" tvg-id="320" tvg-name="studio-yuva" , Studio Yuva
-https://in1.sunilprasad.com.np/yuppLive/studio-yuva/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/wneior.png" tvg-id="235" tvg-name="pitaara-comedy" , Pitaara Comedy
-https://in1.sunilprasad.com.np/yuppLive/pitaara-comedy/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/parvasi-tv-hd.png" tvg-id="200" tvg-name="parvasi-tv-hd" , Parvasi TV HD
-https://in1.sunilprasad.com.np/yuppLive/parvasi-tv-hd/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/pasand.png" tvg-id="169" tvg-name="pasand" , PASAND
-https://in1.sunilprasad.com.np/yuppLive/pasand/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/rengoni-tv.png" tvg-id="107" tvg-name="rengoni-tv" , Rengoni TV
-https://in1.sunilprasad.com.np/yuppLive/rengoni-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/athavan-tv-hd.png" tvg-id="205" tvg-name="athavan-tv-hd" , Athavan TV HD
-https://in1.sunilprasad.com.np/yuppLive/athavan-tv-hd/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/moon-tv.png" tvg-id="167" tvg-name="moon-tv" , Moon TV
-https://in1.sunilprasad.com.np/yuppLive/moon-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/peppers-tv.png" tvg-id="113" tvg-name="peppers-tv" , Peppers TV
-https://in1.sunilprasad.com.np/yuppLive/peppers-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ibc-radio.png" tvg-id="219" tvg-name="ibc-radio" , IBC Radio
-https://in1.sunilprasad.com.np/yuppLive/ibc-radio/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jaihind-tv.png" tvg-id="117" tvg-name="jaihind-tv" , Jaihind TV
-https://in1.sunilprasad.com.np/yuppLive/jaihind-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kerala-vision.png" tvg-id="168" tvg-name="kerala-vision" , Kerala Vision
-https://in1.sunilprasad.com.np/yuppLive/kerala-vision/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/nepal-1.png" tvg-id="183" tvg-name="nepal-1" , Nepal 1
-https://in1.sunilprasad.com.np/yuppLive/nepal-1/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jupiter-tv.png" tvg-id="80" tvg-name="jupiter-tv" , Jupiter TV
-https://in1.sunilprasad.com.np/yuppLive/jupiter-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kawupc.png" tvg-id="41" tvg-name="wildest-wish-tv" , Wildest wish tv
-https://in1.sunilprasad.com.np/yuppLive/wildest-wish-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/athpnb.png" tvg-id="58" tvg-name="edgy-urban" , Edgy Urban
-https://in1.sunilprasad.com.np/yuppLive/edgy-urban/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/xbhpwb.png" tvg-id="23" tvg-name="mastiii" , Mastiii
-https://in1.sunilprasad.com.np/yuppLive/mastiii/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/balle-balle.png" tvg-id="137" tvg-name="balle-balle" , Balle Balle
-https://in1.sunilprasad.com.np/yuppLive/balle-balle/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/insync.png" tvg-id="126" tvg-name="insync" , insync
-https://in1.sunilprasad.com.np/yuppLive/insync/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/haryanvi-hits.png" tvg-id="192" tvg-name="haryanvi-hits" , Haryanvi Hits
-https://in1.sunilprasad.com.np/yuppLive/haryanvi-hits/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/songdew.png" tvg-id="214" tvg-name="songdew" , Songdew
-https://in1.sunilprasad.com.np/yuppLive/songdew/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dnjjkm.png" tvg-id="21" tvg-name="maiboli" , Maiboli
-https://in1.sunilprasad.com.np/yuppLive/maiboli/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/zqbwbs.png" tvg-id="300" tvg-name="punjabi-hits" , Punjabi Hits
-https://in1.sunilprasad.com.np/yuppLive/punjabi-hits/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/boogle-bollywood.png" tvg-id="199" tvg-name="boogle-bollywood" , Boogle Bollywood
-https://in1.sunilprasad.com.np/yuppLive/boogle-bollywood/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/wah-punjabi.png" tvg-id="190" tvg-name="wah-punjabi" , Wah Punjabi
-https://in1.sunilprasad.com.np/yuppLive/wah-punjabi/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/murasu.png" tvg-id="146" tvg-name="murasu" , Murasu
-https://in1.sunilprasad.com.np/yuppLive/murasu/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" tvg-id="70" tvg-name="thalaa-tv" , Thalaa TV
-https://in1.sunilprasad.com.np/yuppLive/thalaa-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kappa-tv.png" tvg-id="166" tvg-name="kappa-tv" , Kappa TV
-https://in1.sunilprasad.com.np/yuppLive/kappa-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kiddo.png" tvg-id="83" tvg-name="kiddo" , Kiddo
-https://in1.sunilprasad.com.np/yuppLive/kiddo/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ehuljr.png" tvg-id="48" tvg-name="cartoon-tv-classics" , Cartoon TV Classics
-https://in1.sunilprasad.com.np/yuppLive/cartoon-tv-classics/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hooray-rhymes.png" tvg-id="323" tvg-name="hooray-rhymes" , Hooray Rhymes
-https://in1.sunilprasad.com.np/yuppLive/hooray-rhymes/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/green-gold-tv.png" tvg-id="281" tvg-name="green-gold-tv" , Green Gold TV
-https://in1.sunilprasad.com.np/yuppLive/green-gold-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jjhfoz.png" tvg-id="176" tvg-name="god-tv" , God TV
-https://in1.sunilprasad.com.np/yuppLive/god-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/wybgyr.png" tvg-id="266" tvg-name="drool" , DROOL
-https://in1.sunilprasad.com.np/yuppLive/drool/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hare-krishna-tv.png" tvg-id="197" tvg-name="hare-krishna-tv" , Hare Krishna TV
-https://in1.sunilprasad.com.np/yuppLive/hare-krishna-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dluhyb.png" tvg-id="8" tvg-name="divya-tv" , Divya TV
-https://in1.sunilprasad.com.np/yuppLive/divya-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/krishna-vani.png" tvg-id="217" tvg-name="krishna-vani" , Krishna Vani
-https://in1.sunilprasad.com.np/yuppLive/krishna-vani/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/santwani.png" tvg-id="136" tvg-name="santwani" , Santwani
-https://in1.sunilprasad.com.np/yuppLive/santwani/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sharnam-tv.png" tvg-id="124" tvg-name="sharnam-tv" , Sharnam TV
-https://in1.sunilprasad.com.np/yuppLive/sharnam-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brahma-kumaris.png" tvg-id="189" tvg-name="brahma-kumaris" , Brahma Kumaris
-https://in1.sunilprasad.com.np/yuppLive/brahma-kumaris/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mangalmay-tv.png" tvg-id="180" tvg-name="mangalmay-tv" , Mangalmay TV
-https://in1.sunilprasad.com.np/yuppLive/mangalmay-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/disha-tv.png" tvg-id="125" tvg-name="disha-tv" , Disha TV
-https://in1.sunilprasad.com.np/yuppLive/disha-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jinvani-channel.png" tvg-id="156" tvg-name="jinvani-channel" , Jinvani Channel
-https://in1.sunilprasad.com.np/yuppLive/jinvani-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/astroscience.png" tvg-id="203" tvg-name="astroscience" , Astroscience
-https://in1.sunilprasad.com.np/yuppLive/astroscience/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/subharti-tv.png" tvg-id="123" tvg-name="subharti-tv" , Subharti TV
-https://in1.sunilprasad.com.np/yuppLive/subharti-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/peace-of-mind.png" tvg-id="206" tvg-name="peace-of-mind" , Peace of Mind
-https://in1.sunilprasad.com.np/yuppLive/peace-of-mind/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vchaou.png" tvg-id="233" tvg-name="svbc-4" , SVBC 4
-https://in1.sunilprasad.com.np/yuppLive/svbc-4/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/divya-bhajan.png" tvg-id="236" tvg-name="divya-bhajan" , Divya Bhajan
-https://in1.sunilprasad.com.np/yuppLive/divya-bhajan/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hosanna-tv-hindi.png" tvg-id="280" tvg-name="hosanna-tv-hindi" , Hosanna TV Hindi
-https://in1.sunilprasad.com.np/yuppLive/hosanna-tv-hindi/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aadinath-tv.png" tvg-id="314" tvg-name="aadinath-tv" , Aadinath TV
-https://in1.sunilprasad.com.np/yuppLive/aadinath-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/awakening-tv.png" tvg-id="315" tvg-name="awakening-tv" , Awakening TV
-https://in1.sunilprasad.com.np/yuppLive/awakening-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jnsfyb.png" tvg-id="287" tvg-name="bhakti-play" , Bhakti Play
-https://in1.sunilprasad.com.np/yuppLive/bhakti-play/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tzvxai.png" tvg-id="304" tvg-name="mahaa-bhakti" , Mahaa Bhakti
-https://in1.sunilprasad.com.np/yuppLive/mahaa-bhakti/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/bhakti-tv.png" tvg-id="110" tvg-name="bhakti-tv" , Bhakti TV
-https://in1.sunilprasad.com.np/yuppLive/bhakti-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/svbc.png" tvg-id="99" tvg-name="svbc" , SVBC
-https://in1.sunilprasad.com.np/yuppLive/svbc/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/yupptv-veda.png" tvg-id="207" tvg-name="yupptv-veda" , YUPPTV VEDA
-https://in1.sunilprasad.com.np/yuppLive/yupptv-veda/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hindu-dharmam.png" tvg-id="191" tvg-name="hindu-dharmam" , Hindu Dharmam
-https://in1.sunilprasad.com.np/yuppLive/hindu-dharmam/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aradana-tv.png" tvg-id="122" tvg-name="aradana-tv" , Aradana TV
-https://in1.sunilprasad.com.np/yuppLive/aradana-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/om-cvr.png" tvg-id="149" tvg-name="om-cvr" , OM CVR
-https://in1.sunilprasad.com.np/yuppLive/om-cvr/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/pmc.png" tvg-id="201" tvg-name="pmc" , PMC
-https://in1.sunilprasad.com.np/yuppLive/pmc/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/scfkep.png" tvg-id="232" tvg-name="svbc-3" , SVBC 3
-https://in1.sunilprasad.com.np/yuppLive/svbc-3/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sri-sankara-kannada.png" tvg-id="145" tvg-name="sri-sankara-kannada" , Sri Sankara Kannada
-https://in1.sunilprasad.com.np/yuppLive/sri-sankara-kannada/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lakshyatv.png" tvg-id="195" tvg-name="lakshyatv" , LakshyaTV
-https://in1.sunilprasad.com.np/yuppLive/lakshyatv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sri-naga-sai-mandir.png" tvg-id="299" tvg-name="sri-naga-sai-mandir" , Sri Naga Sai Mandir
-https://in1.sunilprasad.com.np/yuppLive/sri-naga-sai-mandir/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sri-sankara-tamil.png" tvg-id="144" tvg-name="sri-sankara-tamil" , Sri Sankara Tamil
-https://in1.sunilprasad.com.np/yuppLive/sri-sankara-tamil/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/madha-tv.png" tvg-id="215" tvg-name="madha-tv" , Madha TV
-https://in1.sunilprasad.com.np/yuppLive/madha-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sivan-temple-tv.png" tvg-id="208" tvg-name="sivan-temple-tv" , Sivan Temple TV
-https://in1.sunilprasad.com.np/yuppLive/sivan-temple-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/svbc-2.png" tvg-id="179" tvg-name="svbc-2" , SVBC 2
-https://in1.sunilprasad.com.np/yuppLive/svbc-2/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/angel-tv.png" tvg-id="177" tvg-name="angel-tv" , Angel TV
-https://in1.sunilprasad.com.np/yuppLive/angel-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/swasthik-tv.png" tvg-id="202" tvg-name="swasthik-tv" , Swasthik TV
-https://in1.sunilprasad.com.np/yuppLive/swasthik-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hosanna.png" tvg-id="212" tvg-name="hosanna" , Hosanna
-https://in1.sunilprasad.com.np/yuppLive/hosanna/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/holy-god-tv.png" tvg-id="209" tvg-name="holy-god-tv" , HOLY GOD TV
-https://in1.sunilprasad.com.np/yuppLive/holy-god-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/nambikkai.png" tvg-id="285" tvg-name="nambikkai" , Nambikkai
-https://in1.sunilprasad.com.np/yuppLive/nambikkai/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/shalom-tv.png" tvg-id="142" tvg-name="shalom-tv" , Shalom TV
-https://in1.sunilprasad.com.np/yuppLive/shalom-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/power-vision-tv.png" tvg-id="143" tvg-name="power-vision-tv" , Power Vision TV
-https://in1.sunilprasad.com.np/yuppLive/power-vision-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/goodness-tv.png" tvg-id="173" tvg-name="goodness-tv" , Goodness TV
-https://in1.sunilprasad.com.np/yuppLive/goodness-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/star-vision.png" tvg-id="74" tvg-name="star-vision" , Star Vision
-https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mariantv.png" tvg-id="204" tvg-name="mariantv" , MarianTV
-https://in1.sunilprasad.com.np/yuppLive/mariantv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/cowboy-movie-channel.png" tvg-id="52" tvg-name="cowboy-movie-channel" , Cowboy Movie Channel
-https://in1.sunilprasad.com.np/yuppLive/cowboy-movie-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/horror-tv.png" tvg-id="77" tvg-name="horror-tv" , Horror TV
-https://in1.sunilprasad.com.np/yuppLive/horror-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tensions-tv.png" tvg-id="72" tvg-name="tensions-tv" , Tensions TV
-https://in1.sunilprasad.com.np/yuppLive/tensions-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/drive-in-movie-channel.png" tvg-id="55" tvg-name="drive-in-movie-channel" , Drive In Movie Channel
-https://in1.sunilprasad.com.np/yuppLive/drive-in-movie-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/weshort.png" tvg-id="57" tvg-name="weshort" , Weshort
-https://in1.sunilprasad.com.np/yuppLive/weshort/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kung-fu.png" tvg-id="85" tvg-name="kung-fu" , Kung Fu
-https://in1.sunilprasad.com.np/yuppLive/kung-fu/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/fjbfto.png" tvg-id="256" tvg-name="best-action-tv" , BEST ACTION TV
-https://in1.sunilprasad.com.np/yuppLive/best-action-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vuyumm.png" tvg-id="257" tvg-name="best-drama-tv" ,   BEST DRAMA TV
-https://in1.sunilprasad.com.np/yuppLive/best-drama-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewehpt.png" tvg-id="258" tvg-name="best-thriller-tv" , BEST THRILLER TV
-https://in1.sunilprasad.com.np/yuppLive/best-thriller-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/pocket-films.png" tvg-id="318" tvg-name="pocket-films" , Pocket Films
-https://in1.sunilprasad.com.np/yuppLive/pocket-films/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png" tvg-id="92" tvg-name="tolly-tv1" , Tolly TV
-https://in1.sunilprasad.com.np/yuppLive/tolly-tv1/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tabbar-hits.png" tvg-id="301" tvg-name="tabbar-hits" , Tabbar Hits
-https://in1.sunilprasad.com.np/yuppLive/tabbar-hits/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mbzkrr.png" tvg-id="37" tvg-name="pitaara-tv" , Pitaara TV
-https://in1.sunilprasad.com.np/yuppLive/pitaara-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/qovodm.png" tvg-id="22" tvg-name="dabangg" , Dabangg
-https://in1.sunilprasad.com.np/yuppLive/dabangg/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/mxzyyw.png" tvg-id="4" tvg-name="ndtv-goodtimes" , NDTV GoodTimes
-https://in1.sunilprasad.com.np/yuppLive/ndtv-goodtimes/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/jocyub.png" tvg-id="264" tvg-name="defiance-media" , DEFIANCE MEDIA
-https://in1.sunilprasad.com.np/yuppLive/defiance-media/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/bazmyr.png" tvg-id="267" tvg-name="escape-tv" , ESCAPE TV
-https://in1.sunilprasad.com.np/yuppLive/escape-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kuygkv.png" tvg-id="271" tvg-name="luxury-dreams-tv" , LUXURY DREAMS TV
-https://in1.sunilprasad.com.np/yuppLive/luxury-dreams-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/gjwmjv.png" tvg-id="277" tvg-name="unchainedtv" , UNCHAINEDTV
-https://in1.sunilprasad.com.np/yuppLive/unchainedtv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vanitha-tv.png" tvg-id="114" tvg-name="vanitha-tv" , Vanitha TV
-https://in1.sunilprasad.com.np/yuppLive/vanitha-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/cvr-health.png" tvg-id="286" tvg-name="cvr-health" , CVR Health
-https://in1.sunilprasad.com.np/yuppLive/cvr-health/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lrvzwz.png" tvg-id="234" tvg-name="ayush-tv" , Ayush TV
-https://in1.sunilprasad.com.np/yuppLive/ayush-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/xzbzkm.png" tvg-id="284" tvg-name="willow-sports" , Willow Sports
-https://in1.sunilprasad.com.np/yuppLive/willow-sports/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/fight-tv.png" tvg-id="68" tvg-name="fight-tv" , Fight TV
-https://in1.sunilprasad.com.np/yuppLive/fight-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sqjspw.png" tvg-id="84" tvg-name="kozoom" , Kozoom
-https://in1.sunilprasad.com.np/yuppLive/kozoom/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/xtrem-sports.png" tvg-id="40" tvg-name="xtrem-sports" , Xtrem sports
-https://in1.sunilprasad.com.np/yuppLive/xtrem-sports/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sport-fishing-tv.png" tvg-id="76" tvg-name="sport-fishing-tv" , Sport Fishing TV
-https://in1.sunilprasad.com.np/yuppLive/sport-fishing-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/rwfaja.png" tvg-id="42" tvg-name="america-boating-channel" , America Boating Channel
-https://in1.sunilprasad.com.np/yuppLive/america-boating-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/rrkxqp.png" tvg-id="67" tvg-name="the-chukker-channel" , The Chukker Channel
-https://in1.sunilprasad.com.np/yuppLive/the-chukker-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/imwzux.png" tvg-id="49" tvg-name="chronotv" , ChronoTV
-https://in1.sunilprasad.com.np/yuppLive/chronotv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/itsf.png" tvg-id="79" tvg-name="itsf" , ITSF
-https://in1.sunilprasad.com.np/yuppLive/itsf/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/lvwqlf.png" tvg-id="272" tvg-name="mma-tv" , MMA TV
-https://in1.sunilprasad.com.np/yuppLive/mma-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/cgrggj.png" tvg-id="273" tvg-name="motor-racing" , MOTOR RACING
-https://in1.sunilprasad.com.np/yuppLive/motor-racing/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/whjmwm.png" tvg-id="253" tvg-name="ace-tv" , ACE TV
-https://in1.sunilprasad.com.np/yuppLive/ace-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/cricket-gold.png" tvg-id="290" tvg-name="cricket-gold" , Cricket Gold
-https://in1.sunilprasad.com.np/yuppLive/cricket-gold/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/adventure-sports-tv.png" tvg-id="292" tvg-name="adventure-sports-tv" , Adventure Sports TV
-https://in1.sunilprasad.com.np/yuppLive/adventure-sports-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/drive-speed.png" tvg-id="293" tvg-name="drive--speed" , Drive+ Speed
-https://in1.sunilprasad.com.np/yuppLive/drive--speed/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/hunt-fish-tv.png" tvg-id="294" tvg-name="hunt-fish-tv" , Hunt Fish TV
-https://in1.sunilprasad.com.np/yuppLive/hunt-fish-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/nautical-channel.png" tvg-id="295" tvg-name="nautical-channel" , Nautical Channel
-https://in1.sunilprasad.com.np/yuppLive/nautical-channel/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/badjix.png" tvg-id="298" tvg-name="absinthe-tv" , Absinthe TV
-https://in1.sunilprasad.com.np/yuppLive/absinthe-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/yachting-tv.png" tvg-id="296" tvg-name="yachting-tv" , Yachting TV
-https://in1.sunilprasad.com.np/yuppLive/yachting-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/english-tv.png" tvg-id="66" tvg-name="english-tv" , English TV
-https://in1.sunilprasad.com.np/yuppLive/english-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dlqwlb.png" tvg-id="270" tvg-name="lingua-tv" , LINGUA TV
-https://in1.sunilprasad.com.np/yuppLive/lingua-tv/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/zuqhea.png" tvg-id="251" tvg-name="turito-iit-jee" , Turito IIT JEE
-https://in1.sunilprasad.com.np/yuppLive/turito-iit-jee/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/shgwrd.png" tvg-id="252" tvg-name="turito-neet" , Turito NEET
-https://in1.sunilprasad.com.np/yuppLive/turito-neet/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/crzalk.png" tvg-id="178" tvg-name="t-sat-nipuna" , T-SAT Nipuna
-https://in1.sunilprasad.com.np/yuppLive/t-sat-nipuna/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/etmwbj.png" tvg-id="193" tvg-name="t-sat-vidya" , T-SAT Vidya
-https://in1.sunilprasad.com.np/yuppLive/t-sat-vidya/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/epxndj.png" tvg-id="276" tvg-name="space-series" , SPACE SERIES
-https://in1.sunilprasad.com.np/yuppLive/space-series/master.m3u8|user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1923634031DD_NEWS__mob___384x512.webp" tvg-id="10541" tvg-name="dd-news" , DD News
-https://in1.sunilprasad.com.np/wavespb/10541/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1114380993aaj_tak_mob___384x512.webp" tvg-id="10608" tvg-name="aaj-tak" , AAJ TAK
-https://in1.sunilprasad.com.np/wavespb/10608/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1055584017ABP__mob___384x512.webp" tvg-id="10549" tvg-name="abp-news" , ABP NEWS
-https://in1.sunilprasad.com.np/wavespb/10549/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1787540310TV_9__mob___384x512.webp" tvg-id="10595" tvg-name="tv9-bharatvarsh" , TV9 BHARATVARSH
-https://in1.sunilprasad.com.np/wavespb/10595/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1335619945BHARAT__24___mob___384x512.webp" tvg-id="15306" tvg-name="bharat-24" , Bharat 24
-https://in1.sunilprasad.com.np/wavespb/15306/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/543398583DD_INDIA_Mob_384x512.webp" tvg-id="10539" tvg-name="dd-india" , DD INDIA
-https://in1.sunilprasad.com.np/wavespb/10539/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1579634869GNT__mob___384x512.webp" tvg-id="10546" tvg-name="good-news-today" , GOOD NEWS TODAY
-https://in1.sunilprasad.com.np/wavespb/10546/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1883776933IBC24___TV____720x960.webp" tvg-id="10594" tvg-name="ibc24" , IBC24
-https://in1.sunilprasad.com.np/wavespb/10594/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1245247643INDIA_TODAY_TV____384x512.webp" tvg-id="10547" tvg-name="india-today" , INDIA TODAY
-https://in1.sunilprasad.com.np/wavespb/10547/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1506549014India_TV_News____720x960.webp" tvg-id="14854" tvg-name="india-tv-news" , India TV News
-https://in1.sunilprasad.com.np/wavespb/14854/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/410715399times_now_navbharat_____720x960.webp" tvg-id="10585" tvg-name="navbharat" , NAVBHARAT
-https://in1.sunilprasad.com.np/wavespb/10585/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1172695391NDTV_INDIA_TVW_720x960.webp" tvg-id="10593" tvg-name="ndtv-india" , NDTV INDIA
-https://in1.sunilprasad.com.np/wavespb/10593/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1699305729news_nation___mob___384x512.webp" tvg-id="10552" tvg-name="news-nation" , NEWS NATION
-https://in1.sunilprasad.com.np/wavespb/10552/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/68286256NEWS_18__mob___384x512.webp" tvg-id="10590" tvg-name="news-18-india" , NEWS 18 INDIA
-https://in1.sunilprasad.com.np/wavespb/10590/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1525787808NEWS_24___mob___384x512.webp" tvg-id="10554" tvg-name="news-24-think-first" , NEWS 24 THINK FIRST
-https://in1.sunilprasad.com.np/wavespb/10554/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/336749630RAJ_TV____720x960.webp" tvg-id="10645" tvg-name="raj-tv" , RAJ TV
-https://in1.sunilprasad.com.np/wavespb/10645/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/482795018R_REPUBLIC__mob___384x512.webp" tvg-id="10551" tvg-name="r-republic" , R Republic
-https://in1.sunilprasad.com.np/wavespb/10551/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/93249253R_bharat____TV___mob___384x512.webp" tvg-id="10827" tvg-name="republic-tv-bharat" , Republic TV Bharat
-https://in1.sunilprasad.com.np/wavespb/10827/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/737787656sansad_tv_1_HD___384x512.webp" tvg-id="11022" tvg-name="sansad-tv-1" , SANSAD TV 1
-https://in1.sunilprasad.com.np/wavespb/11022/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/952763056sansad_tv_2HD___384x512.webp" tvg-id="11021" tvg-name="sansad-tv-2" , SANSAD TV 2
-https://in1.sunilprasad.com.np/wavespb/11021/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/2121812114ZEE_NEWS__720x960.webp" tvg-id="14582" tvg-name="zee-news" , Zee News
-https://in1.sunilprasad.com.np/wavespb/14582/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1200604348ABZY_DHAKAD_TV____720x960.webp" tvg-id="10648" tvg-name="abzy-dhakad" , ABZY DHAKAD
-https://in1.sunilprasad.com.np/wavespb/10648/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/434886526ABZY_Movies__TV____720x960.webp" tvg-id="10647" tvg-name="abzy-movies" , ABZY Movies
-https://in1.sunilprasad.com.np/wavespb/10647/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1075363785B4UBHOJPURI_TVSETS_TVW_720x960.webp" tvg-id="10543" tvg-name="b4u-bhojpuri" , B4U Bhojpuri
-https://in1.sunilprasad.com.np/wavespb/10543/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1769340356KADAK_TVSETS_TVW_720x960.webp" tvg-id="10544" tvg-name="b4u-kadak" , B4U KADAK
-https://in1.sunilprasad.com.np/wavespb/10544/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1487466742B4UMOVIES_TVSETS_TVW_720x960.webp" tvg-id="10548" tvg-name="b4u-movies" , B4U Movies
-https://in1.sunilprasad.com.np/wavespb/10548/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1638698552dabangTV___mob___384x512.webp" tvg-id="10598" tvg-name="dabanng" , DABANNG
-https://in1.sunilprasad.com.np/wavespb/10598/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/261265808DD_BHARTI_______720x960.webp" tvg-id="10542" tvg-name="dd-bharati" , DD Bharati
-https://in1.sunilprasad.com.np/wavespb/10542/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/310398427DD_national__mob___384x512.webp" tvg-id="10574" tvg-name="dd-national-hd" , DD National HD
-https://in1.sunilprasad.com.np/wavespb/10574/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1715950932E24_TVW_720x960.webp" tvg-id="10596" tvg-name="e24" , E24
-https://in1.sunilprasad.com.np/wavespb/10596/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1615915601Gangaur_TV____720x960.webp" tvg-id="10932" tvg-name="gangaur" , Gangaur
-https://in1.sunilprasad.com.np/wavespb/10932/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/2121823942MAIBOLI_TV____720x960.webp" tvg-id="10649" tvg-name="maiboli" , MAIBOLI
-https://in1.sunilprasad.com.np/wavespb/10649/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1406677642PITARAMOVIES_TVSETS_TVW_720x960.webp" tvg-id="10553" tvg-name="pitaara-movies" , PITAARA MOVIES
-https://in1.sunilprasad.com.np/wavespb/10553/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1414934314PTCPUNJABI_TVSETS_TVW_720x960.webp" tvg-id="10556" tvg-name="ptc-punjabi" , PTC PUNJABI
-https://in1.sunilprasad.com.np/wavespb/10556/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1276523660PTCPUNJABIGOLD_TVSETS_TVW_720x960.webp" tvg-id="10555" tvg-name="ptc-punjabi-gold" , PTC PUNJABI GOLD
-https://in1.sunilprasad.com.np/wavespb/10555/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1133093497B4U_Music_TVW_720x960.webp" tvg-id="10545" tvg-name="b4u-music" , B4U Music
-https://in1.sunilprasad.com.np/wavespb/10545/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1289247853MASTI_TV___mob___384x512.webp" tvg-id="10651" tvg-name="masti" , MASTI
-https://in1.sunilprasad.com.np/wavespb/10651/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1674728606PTC_MUSIC______720x960.webp" tvg-id="15037" tvg-name="ptc-music" , PTC MUSIC
-https://in1.sunilprasad.com.np/wavespb/15037/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/7812127779x_jalwa__mob___384x512.webp" tvg-id="10605" tvg-name="9x-jalwa" , 9X JALWA
-https://in1.sunilprasad.com.np/wavespb/10605/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/18845391659x_JHAKAAS__mob___384x512.webp" tvg-id="10606" tvg-name="9x-jhakaas" , 9X JHAKAAS
-https://in1.sunilprasad.com.np/wavespb/10606/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/14041644189x_Tashan__mob___384x512.webp" tvg-id="10607" tvg-name="9x-tashan" , 9X TASHAN
-https://in1.sunilprasad.com.np/wavespb/10607/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/11112553419xm___384x512.webp" tvg-id="10591" tvg-name="9xm" , 9XM
-https://in1.sunilprasad.com.np/wavespb/10591/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1014643382DIVYA_TVSETS_TVW_720x960.webp" tvg-id="10550" tvg-name="divya" , DIVYA
-https://in1.sunilprasad.com.np/wavespb/10550/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/310398427DD_national__mob___384x512.webp" tvg-id="10574" tvg-name="dd-national-hd" , DD National HD
-https://in1.sunilprasad.com.np/wavespb/10574/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1923634031DD_NEWS__mob___384x512.webp" tvg-id="10541" tvg-name="dd-news" , DD News
-https://in1.sunilprasad.com.np/wavespb/10541/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/543398583DD_INDIA_Mob_384x512.webp" tvg-id="10539" tvg-name="dd-india" , DD INDIA
-https://in1.sunilprasad.com.np/wavespb/10539/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/261265808DD_BHARTI_______720x960.webp" tvg-id="10542" tvg-name="dd-bharati" , DD Bharati
-https://in1.sunilprasad.com.np/wavespb/10542/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/978964831DD_SPORTS__mob___384x512.webp" tvg-id="10569" tvg-name="dd-sports" , DD SPORTS
-https://in1.sunilprasad.com.np/wavespb/10569/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-#EXTINF:-1 group-title="FTA Channels" tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/2138456152KISSAN_TVSETS_TVW_720x960.webp" tvg-id="10540" tvg-name="dd-kisan" , DD KISAN
-https://in1.sunilprasad.com.np/wavespb/10540/master.m3u8|user-agent=Dalvik/2.1.0 (Linux; U; Android 12; RMX3261 Build/ace2873.0)
-
-
-
 
 #EXTINF:-1 group-title="HINDI | TV" tvg-name=" Nat Geo" , Nat Geo
 http://222222.to:2095/878754545451/5454054542154/205044
@@ -4907,173 +4190,6 @@ http://222222.to:2095/878754545451/5454054542154/204974
 http://222222.to:2095/878754545451/5454054542154/204973
 #EXTINF:-1 group-title="HINDI | TV" tvg-name=" News India 24x7" , News India 24x7
 http://222222.to:2095/878754545451/5454054542154/204972
-
-
-
-
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="77357.NAB" tvg-name="IPL 1 ENGLISH  - PBKS VS DC" ,IPL 1 ENGLISH  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/480999.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78187.NAB" tvg-name="IPL 2 ENGLISH  - PBKS VS DC" ,IPL 2 ENGLISH  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481840.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78188.NAB" tvg-name="IPL 3 HINDI  - PBKS VS DC" ,IPL 3 HINDI  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481841.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78189.NAB" tvg-name="IPL 4 HINDI  - PBKS VS DC" ,IPL 4 HINDI  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481842.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78193.NAB" tvg-name="IPL 5 TAMIL  - PBKS VS DC" ,IPL 5 TAMIL  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481846.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78194.NAB" tvg-name="IPL 6 TELUGU  - PBKS VS DC" ,IPL 6 TELUGU  - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481847.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78195.NAB" tvg-name="IPL 7 PUNJABI - PBKS VS DC" ,IPL 7 PUNJABI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481848.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78236.NAB" tvg-name="IPL 8 PUNJABI BK - PBKS VS DC" ,IPL 8 PUNJABI BK - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481920.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78196.NAB" tvg-name="IPL 9 GUJARATI - PBKS VS DC" ,IPL 9 GUJARATI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481849.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78199.NAB" tvg-name="IPL 10 BENGALI - PBKS VS DC" ,IPL 10 BENGALI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481852.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78200.NAB" tvg-name="IPL 11 HARYANANVI - PBKS VS DC" ,IPL 11 HARYANANVI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481853.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78201.NAB" tvg-name="IPL 12 BIHARI - PBKS VS DC" ,IPL 12 BIHARI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481854.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78202.NAB" tvg-name="IPL 13 MALAYALAM - PBKS  VS DC" ,IPL 13 MALAYALAM - PBKS  VS DC
-https://mactom3u.vodep39240327.workers.dev/481855.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78203.NAB" tvg-name="IPL 14 KANNADA - PBKS VS DC" ,IPL 14 KANNADA - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481856.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-id="78204.NAB" tvg-name="IPL 15  MARATHI - PBKS VS DC" ,IPL 15  MARATHI - PBKS VS DC
-https://mactom3u.vodep39240327.workers.dev/481857.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68956.jpeg" tvg-id="skysportscricket.uk" tvg-name="SKY SPORTS CRICKET FHD 4K.." ,SKY SPORTS CRICKET FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472293.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68939.jpeg" tvg-id="skysportscricket.uk" tvg-name="SKY SPORTS CRICKET FHD.." ,SKY SPORTS CRICKET FHD..
-https://mactom3u.vodep39240327.workers.dev/472276.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68963.jpeg" tvg-id="skysportscricket.uk" tvg-name="SKY SPORTS CRICKET 4K..." ,SKY SPORTS CRICKET 4K...
-https://mactom3u.vodep39240327.workers.dev/1128.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/77658.png" tvg-id="foxsports501hd.au" tvg-name="FOX SPORTS 501." ,FOX SPORTS 501.
-https://mactom3u.vodep39240327.workers.dev/481302.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68957.jpeg" tvg-id="starsports1.in" tvg-name="STAR SPORTS 1 FHD ENGLISH 4K.." ,STAR SPORTS 1 FHD ENGLISH 4K..
-https://mactom3u.vodep39240327.workers.dev/472294.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1133.jpg" tvg-id="starsports1hd.in" tvg-name="STAR SPORTS 1 4K ENGLISH" ,STAR SPORTS 1 4K ENGLISH
-https://mactom3u.vodep39240327.workers.dev/1133.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1134.jpg" tvg-id="starsports1hindi.in" tvg-name="STAR SPORTS 1 4K HINDI" ,STAR SPORTS 1 4K HINDI
-https://mactom3u.vodep39240327.workers.dev/1134.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68958.jpeg" tvg-id="starsports1hd.in" tvg-name="STAR SPORTS 1 FHD HINDI 4K.." ,STAR SPORTS 1 FHD HINDI 4K..
-https://mactom3u.vodep39240327.workers.dev/472295.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68941.jpeg" tvg-id="starsports1hd.in" tvg-name="STAR SPORTS 1 FHD HINDI.." ,STAR SPORTS 1 FHD HINDI..
-https://mactom3u.vodep39240327.workers.dev/472278.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1136.jpg" tvg-id="starsports1tamil.in" tvg-name="STAR SPORTS 1 TAMIL HD" ,STAR SPORTS 1 TAMIL HD
-https://mactom3u.vodep39240327.workers.dev/1136.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68942.jpeg" tvg-id="starsports1tamil.in" tvg-name="STAR SPORTS 1 TAMIL HD.." ,STAR SPORTS 1 TAMIL HD..
-https://mactom3u.vodep39240327.workers.dev/472279.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/73403.png" tvg-id="starsports1telugu.in" tvg-name="STAR SPORTS TELUGU 4K" ,STAR SPORTS TELUGU 4K
-https://mactom3u.vodep39240327.workers.dev/476689.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1135.jpg" tvg-id="starsports1kannada.in" tvg-name="STAR SPORTS 1 KANNADA HD" ,STAR SPORTS 1 KANNADA HD
-https://mactom3u.vodep39240327.workers.dev/1135.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68934.jpeg" tvg-id="Default" tvg-name="A SPORTS.." ,A SPORTS..
-https://mactom3u.vodep39240327.workers.dev/472271.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68963.jpeg" tvg-id="supersportcricket.za" tvg-name="SUPER SPORTS CRICKET 4K.." ,SUPER SPORTS CRICKET 4K..
-https://mactom3u.vodep39240327.workers.dev/472300.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68951.jpeg" tvg-id="Default" tvg-name="A SPORTS 4K.." ,A SPORTS 4K..
-https://mactom3u.vodep39240327.workers.dev/472288.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1121.jpeg" tvg-id="Default" tvg-name="A SPORTS" ,A SPORTS
-https://mactom3u.vodep39240327.workers.dev/1121.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1126.png" tvg-id="ptvsports.pk" tvg-name="PTV SPORTS" ,PTV SPORTS
-https://mactom3u.vodep39240327.workers.dev/1126.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68938.jpeg" tvg-id="ptvsports.pk" tvg-name="PTV SPORTS.." ,PTV SPORTS..
-https://mactom3u.vodep39240327.workers.dev/472275.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68955.jpeg" tvg-id="ptvsports.pk" tvg-name="PTV SPORTS 4K.." ,PTV SPORTS 4K..
-https://mactom3u.vodep39240327.workers.dev/472292.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68967.png" tvg-id="willowcricket.us" tvg-name="WILLOW SPORTS FHD 4K.." ,WILLOW SPORTS FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472304.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1147.jpeg" tvg-id="willowcricket.us" tvg-name="WILLOW SPORTS 4K" ,WILLOW SPORTS 4K
-https://mactom3u.vodep39240327.workers.dev/1147.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1144.jpeg" tvg-id="willowcricket.us" tvg-name="WILLOW CRICKET BK" ,WILLOW CRICKET BK
-https://mactom3u.vodep39240327.workers.dev/1144.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68950.png" tvg-id="willowcricket.us" tvg-name="WILLOW CRICKET..." ,WILLOW CRICKET...
-https://mactom3u.vodep39240327.workers.dev/472287.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68965.png" tvg-id="willowcricket.us" tvg-name="WILLOW CRICKET 4K.." ,WILLOW CRICKET 4K..
-https://mactom3u.vodep39240327.workers.dev/472302.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1145.jpg" tvg-id="willowxtra.us" tvg-name="WILLOW EXTRA 4K" ,WILLOW EXTRA 4K
-https://mactom3u.vodep39240327.workers.dev/1145.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1146.jpg" tvg-id="willowxtra.us" tvg-name="WILLOW EXTRA BK" ,WILLOW EXTRA BK
-https://mactom3u.vodep39240327.workers.dev/1146.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68966.png" tvg-id="willowxtra.us" tvg-name="WILLOW EXTRA FHD 4K.." ,WILLOW EXTRA FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472303.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68947.jpeg" tvg-id="supersportcricket.za" tvg-name="SUPER SPORTS CRICKET.." ,SUPER SPORTS CRICKET..
-https://mactom3u.vodep39240327.workers.dev/472284.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1141.jpeg" tvg-id="supersportcricket.za" tvg-name="SUPER SPORTS CRICKET" ,SUPER SPORTS CRICKET
-https://mactom3u.vodep39240327.workers.dev/1141.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68935.png" tvg-id="astrocricket.my" tvg-name="ASTRO CRICKET FHD.." ,ASTRO CRICKET FHD..
-https://mactom3u.vodep39240327.workers.dev/472272.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68952.png" tvg-id="astrocricket.my" tvg-name="ASTRO CRICKET FHD 4K.." ,ASTRO CRICKET FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472289.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1122.png" tvg-id="astrocricket.my" tvg-name="ASTRO CRICKET 4K" ,ASTRO CRICKET 4K
-https://mactom3u.vodep39240327.workers.dev/1122.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1124.jpeg" tvg-id="starsports1.in" tvg-name="STAR SPORTS 4K" ,STAR SPORTS 4K
-https://mactom3u.vodep39240327.workers.dev/1124.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68960.jpeg" tvg-id="starsports2.in" tvg-name="STAR SPORTS 2 FHD 4K.." ,STAR SPORTS 2 FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472297.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68944.jpeg" tvg-id="starsportsselect2.in" tvg-name="STAR SPORTS 2 FHD..." ,STAR SPORTS 2 FHD...
-https://mactom3u.vodep39240327.workers.dev/472281.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68943.jpeg" tvg-id="starsportsselect2.in" tvg-name="STAR SPORTS 2 HINDI FHD.." ,STAR SPORTS 2 HINDI FHD..
-https://mactom3u.vodep39240327.workers.dev/472280.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1137.jpg" tvg-id="starsports2hd.in" tvg-name="STAR SPORTS 2 HINDI 4K" ,STAR SPORTS 2 HINDI 4K
-https://mactom3u.vodep39240327.workers.dev/1137.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1138.jpg" tvg-id="starsports3.in" tvg-name="STAR SPORTS 3 4K" ,STAR SPORTS 3 4K
-https://mactom3u.vodep39240327.workers.dev/1138.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68959.jpeg" tvg-id="starsports1tamil.in" tvg-name="STAR SPORTS 1 TAMIL HD 4K.." ,STAR SPORTS 1 TAMIL HD 4K..
-https://mactom3u.vodep39240327.workers.dev/472296.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68945.jpeg" tvg-id="starsportsselect1hd.in" tvg-name="STAR SPORTS SELECT 1 FHD.." ,STAR SPORTS SELECT 1 FHD..
-https://mactom3u.vodep39240327.workers.dev/472282.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1139.jpg" tvg-id="starsportsselect1hd.in" tvg-name="STAR SPORTS SELECT 1 4K ENGLISH" ,STAR SPORTS SELECT 1 4K ENGLISH
-https://mactom3u.vodep39240327.workers.dev/1139.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68961.jpeg" tvg-id="starsportsselect1hd.in" tvg-name="STAR SPORTS SELECT 1 FHD 4K.." ,STAR SPORTS SELECT 1 FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472298.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/78032.jpg" tvg-id="Default" tvg-name="STAR SPORTS SELECT 1 4K MALAYALAM" ,STAR SPORTS SELECT 1 4K MALAYALAM
-https://mactom3u.vodep39240327.workers.dev/481683.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68962.jpeg" tvg-id="starsportsselecthd2.in" tvg-name="STAR SPORTS SELECT 2 FHD 4K.." ,STAR SPORTS SELECT 2 FHD 4K..
-https://mactom3u.vodep39240327.workers.dev/472299.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1140.jpg" tvg-id="starsportsselecthd2.in" tvg-name="STAR SPORTS SELECT 2 4K" ,STAR SPORTS SELECT 2 4K
-https://mactom3u.vodep39240327.workers.dev/1140.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68946.jpeg" tvg-id="starsportsselecthd2.in" tvg-name="STAR SPORTS SELECT 2 FHD.." ,STAR SPORTS SELECT 2 FHD..
-https://mactom3u.vodep39240327.workers.dev/472283.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1123.png" tvg-id="ddsports.in" tvg-name="DD SPORTS" ,DD SPORTS
-https://mactom3u.vodep39240327.workers.dev/1123.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68953.png" tvg-id="ddsports.in" tvg-name="DD SPORTS 4K.." ,DD SPORTS 4K..
-https://mactom3u.vodep39240327.workers.dev/472290.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68936.png" tvg-id="ddsports.in" tvg-name="DD SPORTS.." ,DD SPORTS..
-https://mactom3u.vodep39240327.workers.dev/472273.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1132.jpg" tvg-id="Default" tvg-name="SONY SPORTS 5 HD" ,SONY SPORTS 5 HD
-https://mactom3u.vodep39240327.workers.dev/1132.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1142.jpg" tvg-id="Default" tvg-name="T SPORTS BANGLA" ,T SPORTS BANGLA
-https://mactom3u.vodep39240327.workers.dev/1142.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/1143.png" tvg-id="Default" tvg-name="TEN SPORTS" ,TEN SPORTS
-https://mactom3u.vodep39240327.workers.dev/1143.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68949.png" tvg-id="willowcricket.us" tvg-name="TEN SPORTS.." ,TEN SPORTS..
-https://mactom3u.vodep39240327.workers.dev/472286.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68937.jpeg" tvg-id="Default" tvg-name="GEO SUPER.." ,GEO SUPER..
-https://mactom3u.vodep39240327.workers.dev/472274.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/68954.jpeg" tvg-id="Default" tvg-name="GEO SUPER 4K.." ,GEO SUPER 4K..
-https://mactom3u.vodep39240327.workers.dev/472291.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/70042.jpeg" tvg-id="sonyten1.in" tvg-name="SONY TEN 1" ,SONY TEN 1
-https://mactom3u.vodep39240327.workers.dev/473383.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/70043.jpeg" tvg-id="sonyten2.in" tvg-name="SONY TEN 2" ,SONY TEN 2
-https://mactom3u.vodep39240327.workers.dev/473384.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/70044.jpeg" tvg-id="sonyten3.in" tvg-name="SONY TEN 3" ,SONY TEN 3
-https://mactom3u.vodep39240327.workers.dev/473385.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/70045.jpeg" tvg-id="Default" tvg-name="SONY TEN 4" ,SONY TEN 4
-https://mactom3u.vodep39240327.workers.dev/473386.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/73402.png" tvg-id="Default" tvg-name="STAR SPORTS TAMIL 4K" ,STAR SPORTS TAMIL 4K
-https://mactom3u.vodep39240327.workers.dev/476688.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/73404.png" tvg-id="foxcricket.au" tvg-name="FOX CRICKET 4K" ,FOX CRICKET 4K
-https://mactom3u.vodep39240327.workers.dev/476690.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/74306.png" tvg-id="tntsports1.uk" tvg-name="TNT SPORT 1" ,TNT SPORT 1
-https://mactom3u.vodep39240327.workers.dev/477934.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/74307.png" tvg-id="tntsports2.uk" tvg-name="TNT SPORT 2" ,TNT SPORT 2
-https://mactom3u.vodep39240327.workers.dev/477935.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-#EXTINF:-1 group-title="SPORTS | CRICKET" tvg-logo="http://tv.saartv.cc/stalker_portal/misc/logos/320/74308.png" tvg-id="tntsports3.uk" tvg-name="TNT SPORT 3" ,TNT SPORT 3
-https://mactom3u.vodep39240327.workers.dev/477936.m3u8?host=tv.saartv.cc&path=%2Fstalker_portal%2F&mac=00%3A1A%3A79%3A00%3A4D%3A84&serial=58E6A1E78FB02&device_id=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&device_id_2=6AD7860A1E2D78D9961D17DFA34D4C70D06CFFC1F807B8115F627648121C4339&stb_type=MAG270
-
-
-
 
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8YJPCnv/FB-IMG-1676125032376.jpg" group-title="Uncategorized",tvg-logo="https://i.ibb.co/8YJPCnv/FB-IMG-1676125032376.jpg",Md.Mahabubul Alam Mim
