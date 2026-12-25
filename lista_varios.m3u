@@ -1,4 +1,4 @@
-#EXTM3U billed-msg="2026-12-25 04:23:19"
+#EXTM3U billed-msg="2026-12-25 12:58:13"
 #EXTM3U
 #EXTINF:-1 tvg-id="6TVTelugu.in@SD" group-title="ALL INDIA FREE",6 TV Telugu (576p)
 https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
@@ -3914,6 +3914,10 @@ http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
 http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" group-title="ALL INDIA FREE",Discovery Channel HD (1080p)
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in@SD" group-title="ALL INDIA FREE",TLC (576p)
+http://45.251.32.131:8096/TLC/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in@HD" group-title="ALL INDIA FREE",TLC HD (1080p)
+http://45.251.32.131:8096/TLC_HD/index.m3u8
 
 #EXTM3U x-tvg-url="https://avkb.short.gy/epg.xml.gz"
 
